@@ -7,6 +7,7 @@
   "page": true,
   "divider": "Your year",
   "infoCards": ["languages", "heatmap", "opensource", "rhythm"],
+  "motion": "calm",
   "legend": false,
   "frames": 48,
   "quality": 75

@@ -24,6 +24,9 @@ You will have your own animated GitHub profile README in about five minutes.
 - **Change the colour.** The template uses the cyberpunk skin. For the calmer `default` skin in your
   own accent colour, set `"skin": "default"` and `"skinAccent": "#ff2e88"` in `starforge.config.json`.
   The cyberpunk skin keeps its own colours, so `skinAccent` only works with `"default"`.
+- **Motion.** The template runs in `"calm"` mode: the hero and the preset keep moving, in gentle
+  steps, and the rest of the page is still, which keeps the page light on slower machines. Set
+  `"motion": "full"` for the original smooth motion, or `"still"` for none.
 - **Your private contributions.** By default the workflow can only see your public activity. To
   include private contributions, create a personal access token with the `read:user` scope and
   save it as a repository secret named `STARFORGE_TOKEN`.
