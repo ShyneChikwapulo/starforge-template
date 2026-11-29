@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-28T11:42:40.099Z",
+  "generatedAt": "2026-11-29T11:54:14.893Z",
   "visibility": "public",
   "user": {
     "login": "ShyneChikwapulo",
@@ -11,19 +11,15 @@
     "following": 32
   },
   "window": {
-    "from": "2025-11-29",
-    "to": "2026-11-28"
+    "from": "2025-11-30",
+    "to": "2026-11-29"
   },
   "contributions": {
-    "commits": 569,
-    "pullRequests": 11,
+    "commits": 610,
+    "pullRequests": 12,
     "issues": 1,
     "reviews": 0,
     "calendar": [
-      {
-        "date": "2025-11-29",
-        "count": 0
-      },
       {
         "date": "2025-11-30",
         "count": 0
@@ -1466,7 +1462,7 @@
       },
       {
         "date": "2026-11-25",
-        "count": 27
+        "count": 28
       },
       {
         "date": "2026-11-26",
@@ -1474,10 +1470,14 @@
       },
       {
         "date": "2026-11-27",
-        "count": 7
+        "count": 9
       },
       {
         "date": "2026-11-28",
+        "count": 47
+      },
+      {
+        "date": "2026-11-29",
         "count": 0
       }
     ]
@@ -1486,100 +1486,100 @@
     {
       "name": "Python",
       "color": "#3572A5",
-      "bytes": 23085544,
+      "bytes": 23123819,
       "repoCount": 9,
-      "share": 0.7536386652020598
+      "share": 0.7539419074149222
     },
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "bytes": 2818878,
+      "bytes": 2818553,
       "repoCount": 9,
-      "share": 0.09202362540330226
+      "share": 0.0918976759405551
     },
     {
       "name": "TypeScript",
       "color": "#3178c6",
       "bytes": 2328732,
       "repoCount": 3,
-      "share": 0.07602257395768205
+      "share": 0.07592727853206975
     },
     {
       "name": "CSS",
       "color": "#663399",
-      "bytes": 1285671,
+      "bytes": 1285931,
       "repoCount": 8,
-      "share": 0.04197134693161216
+      "share": 0.041927212410025276
     },
     {
       "name": "HTML",
       "color": "#e34c26",
-      "bytes": 409814,
+      "bytes": 410050,
       "repoCount": 10,
-      "share": 0.013378574745352197
+      "share": 0.013369499178984615
     },
     {
       "name": "Dart",
       "color": "#00B4AB",
       "bytes": 388943,
       "repoCount": 1,
-      "share": 0.012697230932036289
+      "share": 0.012681314764472169
     },
     {
       "name": "C#",
       "color": "#7355dd",
       "bytes": 248724,
       "repoCount": 2,
-      "share": 0.00811971437033137
+      "share": 0.008109536187766784
     },
     {
       "name": "C",
       "color": "#555555",
       "bytes": 43726,
       "repoCount": 1,
-      "share": 0.0014274562589742423
+      "share": 0.0014256669213517407
     },
     {
       "name": "PowerShell",
       "color": "#012456",
       "bytes": 8834,
       "repoCount": 1,
-      "share": 0.0002883901704198522
+      "share": 0.00028802866905779806
     },
     {
       "name": "Shell",
       "color": "#89e051",
       "bytes": 7076,
       "repoCount": 2,
-      "share": 0.00023099941655998124
+      "share": 0.00023070985536031004
     },
     {
       "name": "Dockerfile",
       "color": "#384d54",
       "bytes": 4786,
       "repoCount": 2,
-      "share": 0.00015624126733409697
+      "share": 0.0001560454165848564
     },
     {
       "name": "Swift",
       "color": "#F05138",
       "bytes": 900,
       "repoCount": 1,
-      "share": 0.000029380932010172855
+      "share": 0.0000293441025755058
     },
     {
       "name": "Go Template",
       "color": "#00ADD8",
       "bytes": 356,
       "repoCount": 1,
-      "share": 0.000011621790884023928
+      "share": 0.000011607222796533405
     },
     {
       "name": "Kotlin",
       "color": "#A97BFF",
       "bytes": 128,
       "repoCount": 1,
-      "share": 0.000004178621441446806
+      "share": 0.0000041733834774052695
     }
   ],
   "repositories": [
@@ -1605,7 +1605,7 @@
       "primaryLanguage": null,
       "topics": [],
       "createdAt": "2026-11-16T00:21:58Z",
-      "pushedAt": "2026-11-27T12:14:02Z",
+      "pushedAt": "2026-11-28T11:43:16Z",
       "isFork": false,
       "isArchived": false
     },
@@ -1631,7 +1631,7 @@
       "primaryLanguage": null,
       "topics": [],
       "createdAt": "2026-11-04T07:42:40Z",
-      "pushedAt": "2026-11-27T12:24:04Z",
+      "pushedAt": "2026-11-28T11:48:25Z",
       "isFork": false,
       "isArchived": false
     },
@@ -1761,7 +1761,7 @@
       "primaryLanguage": "JavaScript",
       "topics": [],
       "createdAt": "2026-10-04T01:32:33Z",
-      "pushedAt": "2026-11-27T19:23:50Z",
+      "pushedAt": "2026-11-28T18:01:26Z",
       "isFork": false,
       "isArchived": false
     },
@@ -1787,7 +1787,7 @@
       "primaryLanguage": "Python",
       "topics": [],
       "createdAt": "2026-03-27T01:24:20Z",
-      "pushedAt": "2026-11-27T09:49:54Z",
+      "pushedAt": "2026-11-28T12:44:16Z",
       "isFork": false,
       "isArchived": false
     },
@@ -1883,15 +1883,15 @@
       "isArchived": false
     },
     {
-      "name": "Social_Media_App",
-      "url": "https://github.com/ShyneChikwapulo/Social_Media_App",
+      "name": "VossieGram",
+      "url": "https://github.com/ShyneChikwapulo/VossieGram",
       "description": "Social media platform enabling users to follow/unfollow, upload posts, like content, view profiles, search users, update profiles, and engage in real-time chat with other users. Features also include browsing news, accessing a library for finding books.",
       "stars": 0,
       "forks": 0,
       "primaryLanguage": "JavaScript",
       "topics": [],
       "createdAt": "2024-05-07T20:16:26Z",
-      "pushedAt": "2025-06-04T04:00:42Z",
+      "pushedAt": "2026-11-29T09:00:09Z",
       "isFork": false,
       "isArchived": false
     },
@@ -1915,9 +1915,9 @@
     "forks": 2
   },
   "pullRequestStats": {
-    "opened": 11,
-    "merged": 9,
-    "mergedAllTime": 9
+    "opened": 12,
+    "merged": 10,
+    "mergedAllTime": 10
   },
   "community": {
     "sponsoring": 0,
@@ -1962,25 +1962,25 @@
         {
           "nameWithOwner": "appwrite/appwrite",
           "url": "https://github.com/appwrite/appwrite",
-          "stars": 58602,
+          "stars": 58628,
           "mergedPullRequests": 1
         },
         {
           "nameWithOwner": "github/docs",
           "url": "https://github.com/github/docs",
-          "stars": 21562,
+          "stars": 21572,
           "mergedPullRequests": 2
         },
         {
           "nameWithOwner": "dotnet/orleans",
           "url": "https://github.com/dotnet/orleans",
-          "stars": 10934,
+          "stars": 10933,
           "mergedPullRequests": 2
         },
         {
           "nameWithOwner": "dotnet/docs",
           "url": "https://github.com/dotnet/docs",
-          "stars": 4781,
+          "stars": 4784,
           "mergedPullRequests": 1
         }
       ]
