@@ -8,6 +8,7 @@
   "divider": "Your year",
   "infoCards": ["languages", "heatmap", "opensource", "rhythm"],
   "motion": "calm",
+  "blend": true,
   "legend": false,
   "frames": 48,
   "quality": 75
