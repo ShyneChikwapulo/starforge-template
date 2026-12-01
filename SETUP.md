@@ -27,6 +27,8 @@ You will have your own animated GitHub profile README in about five minutes.
 - **Motion.** The template runs in `"calm"` mode: the hero and the preset keep moving, in gentle
   steps, and the rest of the page is still, which keeps the page light on slower machines. Set
   `"motion": "full"` for the original smooth motion, or `"still"` for none.
+- **Blend.** The template draws on GitHub's own dark ground with no border, so the cards melt into
+  the page instead of sitting on it like a slab. Set `"blend": false` for the original framed look.
 - **Your private contributions.** By default the workflow can only see your public activity. To
   include private contributions, create a personal access token with the `read:user` scope and
   save it as a repository secret named `STARFORGE_TOKEN`.
