@@ -10,6 +10,8 @@
   "motion": "calm",
   "blend": true,
   "legend": false,
+  "width": 600,
+  "height": 600,
   "frames": 48,
   "quality": 75
 }
