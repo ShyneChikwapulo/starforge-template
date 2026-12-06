@@ -9,6 +9,7 @@
   "infoCards": ["languages", "heatmap", "opensource", "rhythm"],
   "motion": "calm",
   "blend": true,
+  "theme": "both",
   "legend": false,
   "width": 600,
   "height": 600,
