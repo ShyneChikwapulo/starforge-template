@@ -16,19 +16,24 @@ You will have your own animated GitHub profile README in about five minutes.
 
 - **Pick other presets.** The template draws `atom`. Edit `presets` in `starforge.config.json` to
   change it or add more. The choices are `galaxy`, `tunnel`, `tree`, `atom` and `chess`. If you
-  change which ones you use, change the matching `<img>` lines in `README.md` too: each preset's
-  card is `<preset>-card.svg`.
+  change which ones you use, change the matching `<picture>` blocks in `README.md` too: each preset's
+  card is `<preset>-card.svg`, with a `<preset>-card-light.svg` twin.
 - **Pick your info cards.** `infoCards` in `starforge.config.json` lists the plain data cards:
   `languages`, `heatmap`, `opensource` and `rhythm`. Each is written as `<card>-card.svg`, so if you
-  add or remove one, add or remove the matching `<img>` line in `README.md` too.
+  add or remove one, add or remove the matching `<picture>` block in `README.md` too (copy an
+  existing one and change the name; the light twin is `<card>-card-light.svg`).
 - **Change the colour.** The template uses the cyberpunk skin. For the calmer `default` skin in your
   own accent colour, set `"skin": "default"` and `"skinAccent": "#ff2e88"` in `starforge.config.json`.
   The cyberpunk skin keeps its own colours, so `skinAccent` only works with `"default"`.
 - **Motion.** The template runs in `"calm"` mode: the hero and the preset keep moving, in gentle
   steps, and the rest of the page is still, which keeps the page light on slower machines. Set
   `"motion": "full"` for the original smooth motion, or `"still"` for none.
-- **Blend.** The template draws on GitHub's own dark ground with no border, so the cards melt into
-  the page instead of sitting on it like a slab. Set `"blend": false` for the original framed look.
+- **Light and dark.** The template draws with no ground and no border, so the cards melt into the
+  page whatever its colour instead of sitting on it like a slab, and `"theme": "both"` also writes a
+  `-light` twin of every piece (`hero-light.svg` and so on). Each image in `README.md` is a
+  `<picture>` that shows the dark file on GitHub's dark themes and the twin on its light theme. The
+  twins exist only while `"blend": true` and `"theme": "both"` are both set. If you turn either
+  off, replace each `<picture>` in `README.md` with one plain `<img>` of the dark file.
 - **Your private contributions.** By default the workflow can only see your public activity. To
   include private contributions, create a personal access token with the `read:user` scope and
   save it as a repository secret named `STARFORGE_TOKEN`.
