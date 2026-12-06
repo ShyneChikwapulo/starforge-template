@@ -1,10 +1,42 @@
-<img align="top" src="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-template/starforge-assets/hero.svg?v=95de2fbb20" width="100%" /><br>
-<img align="top" src="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-template/starforge-assets/divider.svg?v=95de2fbb20" width="100%" /><br>
-<img align="top" src="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-template/starforge-assets/atom-card.svg?v=95de2fbb20" width="100%" /><br>
-<img align="top" src="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-template/starforge-assets/languages-card.svg?v=95de2fbb20" alt="My languages, by share of code" width="100%" /><br>
-<img align="top" src="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-template/starforge-assets/heatmap-card.svg?v=95de2fbb20" alt="My contributions over the last 12 months" width="100%" /><br>
-<img align="top" src="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-template/starforge-assets/opensource-card.svg?v=95de2fbb20" alt="My pull requests and the projects I have contributed to" width="100%" /><br>
-<img align="top" src="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-template/starforge-assets/rhythm-card.svg?v=95de2fbb20" alt="When my contributions happen, by weekday and by month" width="100%" /><br>
-<img align="top" src="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-template/starforge-assets/footer.svg?v=95de2fbb20" width="100%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-template/starforge-assets/hero.svg?v=95de2fbb20" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-template/starforge-assets/hero-light.svg?v=95de2fbb20" />
+  <img align="top" src="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-template/starforge-assets/hero.svg?v=95de2fbb20" width="100%" />
+</picture><br>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-template/starforge-assets/divider.svg?v=95de2fbb20" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-template/starforge-assets/divider-light.svg?v=95de2fbb20" />
+  <img align="top" src="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-template/starforge-assets/divider.svg?v=95de2fbb20" width="100%" />
+</picture><br>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-template/starforge-assets/atom-card.svg?v=95de2fbb20" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-template/starforge-assets/atom-card-light.svg?v=95de2fbb20" />
+  <img align="top" src="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-template/starforge-assets/atom-card.svg?v=95de2fbb20" width="100%" />
+</picture><br>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-template/starforge-assets/languages-card.svg?v=95de2fbb20" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-template/starforge-assets/languages-card-light.svg?v=95de2fbb20" />
+  <img align="top" src="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-template/starforge-assets/languages-card.svg?v=95de2fbb20" alt="My languages, by share of code" width="100%" />
+</picture><br>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-template/starforge-assets/heatmap-card.svg?v=95de2fbb20" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-template/starforge-assets/heatmap-card-light.svg?v=95de2fbb20" />
+  <img align="top" src="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-template/starforge-assets/heatmap-card.svg?v=95de2fbb20" alt="My contributions over the last 12 months" width="100%" />
+</picture><br>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-template/starforge-assets/opensource-card.svg?v=95de2fbb20" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-template/starforge-assets/opensource-card-light.svg?v=95de2fbb20" />
+  <img align="top" src="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-template/starforge-assets/opensource-card.svg?v=95de2fbb20" alt="My pull requests and the projects I have contributed to" width="100%" />
+</picture><br>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-template/starforge-assets/rhythm-card.svg?v=95de2fbb20" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-template/starforge-assets/rhythm-card-light.svg?v=95de2fbb20" />
+  <img align="top" src="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-template/starforge-assets/rhythm-card.svg?v=95de2fbb20" alt="When my contributions happen, by weekday and by month" width="100%" />
+</picture><br>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-template/starforge-assets/footer.svg?v=95de2fbb20" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-template/starforge-assets/footer-light.svg?v=95de2fbb20" />
+  <img align="top" src="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-template/starforge-assets/footer.svg?v=95de2fbb20" width="100%" />
+</picture>
 
 <sub>Character: "Cyber Samurai" by [KhoaMinh](https://sketchfab.com/duongminhkhoa231), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); changes: rendered to animation frames with added lighting and a procedural idle motion. Atom: ["Github_kitten"](https://sketchfab.com/3d-models/github-kitten-83d5a6d1a12b4427bbfd662fbc478f8d) by [m.adityamondal2003](https://sketchfab.com/m.adityamondal2003), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); changes: posed at rest, rescaled and resampled as points. Language logos from [Devicon](https://devicon.dev) (MIT). Made with [Starforge](https://github.com/ShyneChikwapulo/Starforge).</sub>
