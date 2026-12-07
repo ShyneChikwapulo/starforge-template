@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-06T18:54:26.955Z",
+  "generatedAt": "2026-12-07T13:18:58.987Z",
   "visibility": "public",
   "user": {
     "login": "ShyneChikwapulo",
@@ -11,19 +11,15 @@
     "following": 32
   },
   "window": {
-    "from": "2025-12-07",
-    "to": "2026-12-06"
+    "from": "2025-12-08",
+    "to": "2026-12-07"
   },
   "contributions": {
-    "commits": 850,
+    "commits": 853,
     "pullRequests": 28,
     "issues": 1,
     "reviews": 0,
     "calendar": [
-      {
-        "date": "2025-12-07",
-        "count": 0
-      },
       {
         "date": "2025-12-08",
         "count": 0
@@ -1478,7 +1474,11 @@
       },
       {
         "date": "2026-12-06",
-        "count": 73
+        "count": 76
+      },
+      {
+        "date": "2026-12-07",
+        "count": 0
       }
     ]
   },
@@ -1488,112 +1488,112 @@
       "color": "#3572A5",
       "bytes": 23847895,
       "repoCount": 10,
-      "share": 0.8639169728952102
+      "share": 0.8635343877976637
     },
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "bytes": 2353680,
+      "bytes": 2365752,
       "repoCount": 3,
-      "share": 0.0852647204612398
+      "share": 0.08566408922049927
     },
     {
       "name": "Dart",
       "color": "#00B4AB",
       "bytes": 388943,
       "repoCount": 1,
-      "share": 0.014089900143756157
+      "share": 0.014083660440185044
     },
     {
       "name": "HTML",
       "color": "#e34c26",
-      "bytes": 371454,
+      "bytes": 371612,
       "repoCount": 10,
-      "share": 0.013456341335359678
+      "share": 0.013456103396893746
     },
     {
       "name": "C#",
       "color": "#7355dd",
       "bytes": 251072,
       "repoCount": 3,
-      "share": 0.009095367210344821
+      "share": 0.009091339332596652
     },
     {
       "name": "CSS",
       "color": "#663399",
       "bytes": 245002,
       "repoCount": 8,
-      "share": 0.008875474594016464
+      "share": 0.008871544095577543
     },
     {
       "name": "JavaScript",
       "color": "#f1e05a",
       "bytes": 75489,
       "repoCount": 9,
-      "share": 0.0027346744174647918
+      "share": 0.0027334633685890445
     },
     {
       "name": "C",
       "color": "#555555",
       "bytes": 43726,
       "repoCount": 1,
-      "share": 0.0015840238124503634
+      "share": 0.0015833223284839454
     },
     {
       "name": "PowerShell",
       "color": "#012456",
       "bytes": 8834,
       "repoCount": 1,
-      "share": 0.00032002164293981866
+      "share": 0.00031987992155301594
     },
     {
       "name": "Shell",
       "color": "#89e051",
       "bytes": 7076,
       "repoCount": 2,
-      "share": 0.00025633610430633426
+      "share": 0.00025622258602095774
     },
     {
       "name": "Dockerfile",
       "color": "#384d54",
       "bytes": 4786,
       "repoCount": 2,
-      "share": 0.0001733782638793267
+      "share": 0.0001733014834223154
     },
     {
       "name": "Jinja",
       "color": "#a52a22",
       "bytes": 4463,
       "repoCount": 1,
-      "share": 0.00016167722350468765
+      "share": 0.000161605624846175
     },
     {
       "name": "Swift",
       "color": "#F05138",
       "bytes": 900,
       "repoCount": 1,
-      "share": 0.00003260351807174969
+      "share": 0.00003258907962392057
     },
     {
       "name": "Mako",
       "color": "#7e858d",
       "bytes": 579,
       "repoCount": 1,
-      "share": 0.000020974929959492303
+      "share": 0.000020965641224722235
     },
     {
       "name": "Go Template",
       "color": "#00ADD8",
       "bytes": 356,
       "repoCount": 1,
-      "share": 0.000012896502703936546
+      "share": 0.000012890791495684137
     },
     {
       "name": "Kotlin",
       "color": "#A97BFF",
       "bytes": 128,
       "repoCount": 1,
-      "share": 0.000004636944792426623
+      "share": 0.000004634891324290926
     }
   ],
   "repositories": [
@@ -1645,7 +1645,7 @@
       "primaryLanguage": null,
       "topics": [],
       "createdAt": "2026-11-16T00:21:58Z",
-      "pushedAt": "2026-12-06T18:54:00Z",
+      "pushedAt": "2026-12-06T18:55:21Z",
       "isFork": false,
       "isArchived": false
     },
@@ -1678,13 +1678,24 @@
     {
       "name": "Starforge",
       "url": "https://github.com/ShyneChikwapulo/Starforge",
-      "description": "Turn GitHub activity into deterministic 3D particle visuals for your profile README",
+      "description": "Turn your GitHub data into 3D visualisations, with no third-party servers.",
       "stars": 0,
       "forks": 0,
       "primaryLanguage": "TypeScript",
-      "topics": [],
+      "topics": [
+        "3d",
+        "data-visualization",
+        "github-actions",
+        "github-profile-readme",
+        "github-readme",
+        "github-stats",
+        "profile-readme",
+        "svg",
+        "typescript",
+        "webp"
+      ],
       "createdAt": "2026-11-03T11:08:08Z",
-      "pushedAt": "2026-12-06T18:51:09Z",
+      "pushedAt": "2026-12-07T05:30:50Z",
       "isFork": false,
       "isArchived": false
     },
@@ -1944,7 +1955,7 @@
       "primaryLanguage": "Python",
       "topics": [],
       "createdAt": "2024-05-07T20:16:26Z",
-      "pushedAt": "2026-12-06T17:45:52Z",
+      "pushedAt": "2026-12-07T04:53:48Z",
       "isFork": false,
       "isArchived": false
     },
@@ -1983,7 +1994,7 @@
       {
         "nameWithOwner": "ShyneChikwapulo/Starforge",
         "url": "https://github.com/ShyneChikwapulo/Starforge",
-        "description": "Turn GitHub activity into deterministic 3D particle visuals for your profile README",
+        "description": "Turn your GitHub data into 3D visualisations, with no third-party servers.",
         "stars": 0,
         "primaryLanguage": "TypeScript"
       },
@@ -2015,19 +2026,19 @@
         {
           "nameWithOwner": "appwrite/appwrite",
           "url": "https://github.com/appwrite/appwrite",
-          "stars": 58920,
+          "stars": 58913,
           "mergedPullRequests": 1
         },
         {
           "nameWithOwner": "github/docs",
           "url": "https://github.com/github/docs",
-          "stars": 21648,
+          "stars": 21650,
           "mergedPullRequests": 2
         },
         {
           "nameWithOwner": "dotnet/orleans",
           "url": "https://github.com/dotnet/orleans",
-          "stars": 10933,
+          "stars": 10934,
           "mergedPullRequests": 2
         },
         {
