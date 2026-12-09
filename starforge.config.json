@@ -6,7 +6,7 @@
   "presetCard": true,
   "page": true,
   "divider": "Your year",
-  "infoCards": ["languages", "heatmap", "opensource", "rhythm"],
+  "infoCards": ["languages", "heatmap", "opensource", "rhythm", "graph"],
   "motion": "calm",
   "blend": true,
   "theme": "both",
