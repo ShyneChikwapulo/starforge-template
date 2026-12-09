@@ -19,9 +19,9 @@ You will have your own animated GitHub profile README in about five minutes.
   change which ones you use, change the matching `<picture>` blocks in `README.md` too: each preset's
   card is `<preset>-card.svg`, with a `<preset>-card-light.svg` twin.
 - **Pick your info cards.** `infoCards` in `starforge.config.json` lists the plain data cards:
-  `languages`, `heatmap`, `opensource` and `rhythm`. Each is written as `<card>-card.svg`, so if you
+  `languages`, `heatmap`, `opensource`, `rhythm` and `graph`. Each is written as `<card>-card.svg`, so if you
   add or remove one, add or remove the matching `<picture>` block in `README.md` too (copy an
-  existing one and change the name; the light twin is `<card>-card-light.svg`).
+  existing one and change the name; the light twin is `<card>-card-light.svg`). The `graph` card grows once when the page loads and then stands still.
 - **Change the colour.** The template uses the cyberpunk skin. For the calmer `default` skin in your
   own accent colour, set `"skin": "default"` and `"skinAccent": "#ff2e88"` in `starforge.config.json`.
   The cyberpunk skin keeps its own colours, so `skinAccent` only works with `"default"`.
