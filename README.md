@@ -4,6 +4,11 @@
   <img align="top" src="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-template/starforge-assets/hero.svg?v=d7aa05a86d" width="100%" />
 </picture><br>
 <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-template/starforge-assets/tech-card.svg?v=d7aa05a86d" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-template/starforge-assets/tech-card-light.svg?v=d7aa05a86d" />
+  <img align="top" src="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-template/starforge-assets/tech-card.svg?v=d7aa05a86d" alt="The technologies I work with, chosen by me" width="100%" />
+</picture><br>
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-template/starforge-assets/divider.svg?v=d7aa05a86d" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-template/starforge-assets/divider-light.svg?v=d7aa05a86d" />
   <img align="top" src="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-template/starforge-assets/divider.svg?v=d7aa05a86d" width="100%" />

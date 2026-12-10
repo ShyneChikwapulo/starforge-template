@@ -19,7 +19,7 @@ You will have your own animated GitHub profile README in about five minutes.
   change which ones you use, change the matching `<picture>` blocks in `README.md` too: each preset's
   card is `<preset>-card.svg`, with a `<preset>-card-light.svg` twin.
 - **Pick your info cards.** `infoCards` in `starforge.config.json` lists the plain data cards:
-  `languages`, `heatmap`, `opensource`, `rhythm` and `graph`. Each is written as `<card>-card.svg`, so if you
+  `languages`, `heatmap`, `opensource`, `rhythm`, `graph` and `tech`. Each is written as `<card>-card.svg`, so if you
   add or remove one, add or remove the matching `<picture>` block in `README.md` too (copy an
   existing one and change the name; the light twin is `<card>-card-light.svg`). The `graph` card grows once when the page loads and then stands still.
 - **Change the colour.** The template uses the cyberpunk skin. For the calmer `default` skin in your
@@ -34,6 +34,11 @@ You will have your own animated GitHub profile README in about five minutes.
   `<picture>` that shows the dark file on GitHub's dark themes and the twin on its light theme. The
   twins exist only while `"blend": true` and `"theme": "both"` are both set. If you turn either
   off, replace each `<picture>` in `README.md` with one plain `<img>` of the dark file.
+- **Your tech stack.** `techStack` in `starforge.config.json` lists the technologies on the tech
+  card, either as a list (`["Python", "C#"]`) or in named groups. It is a list you chose, not a
+  measurement. Names are matched however you write them (`C#`, `.NET`, `node.js`); a name with no logo
+  is drawn as text and the workflow log warns about it. To remove the card, delete `"tech"` from
+  `infoCards` and its `<picture>` block from `README.md`.
 - **Your private contributions.** By default the workflow can only see your public activity. To
   include private contributions, create a personal access token with the `read:user` scope and
   save it as a repository secret named `STARFORGE_TOKEN`.
