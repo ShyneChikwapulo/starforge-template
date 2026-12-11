@@ -6,12 +6,18 @@
   "presetCard": true,
   "page": true,
   "divider": "Your year",
-  "infoCards": ["languages", "heatmap", "opensource", "rhythm", "graph", "tech"],
+  "infoCards": ["languages", "heatmap", "opensource", "rhythm", "graph", "tech", "links"],
   "techStack": {
     "Languages": ["Python", "C#", "TypeScript", "Dart", "JavaScript", "HTML", "CSS"],
     "Frameworks": [".NET", "Blazor", "FastAPI", "Flutter"],
     "Data and tools": ["SQL Server", "Git", "GitHub"]
   },
+  "links": [
+    { "label": "GitHub", "url": "https://github.com/ShyneChikwapulo" },
+    { "label": "Portfolio", "url": "https://shine-chikwapulo.netlify.app" },
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/shine-chikwapulo-741b20265/" },
+    { "label": "Email", "url": "mailto:chikwapuloshine@gmail.com" }
+  ],
   "motion": "calm",
   "blend": true,
   "theme": "both",
