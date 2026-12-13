@@ -19,7 +19,7 @@ You will have your own animated GitHub profile README in about five minutes.
   change which ones you use, change the matching `<picture>` blocks in `README.md` too: each preset's
   card is `<preset>-card.svg`, with a `<preset>-card-light.svg` twin.
 - **Pick your info cards.** `infoCards` in `starforge.config.json` lists the plain data cards:
-  `languages`, `heatmap`, `opensource`, `rhythm`, `graph`, `tech` and `links`. Each is written as `<card>-card.svg`, so if you
+  `languages`, `heatmap`, `opensource`, `rhythm`, `graph`, `tech`, `links`, `quote` and `overview`. Each is written as `<card>-card.svg`, so if you
   add or remove one, add or remove the matching `<picture>` block in `README.md` too (copy an
   existing one and change the name; the light twin is `<card>-card-light.svg`). The `graph` card grows once when the page loads and then stands still.
 - **Change the colour.** The template uses the cyberpunk skin. For the calmer `default` skin in your
@@ -45,6 +45,11 @@ You will have your own animated GitHub profile README in about five minutes.
   the one-line version under the footer in `README.md` is what makes your links work: every run
   writes the same line to `links.md` on the `starforge-assets` branch, and the workflow log prints
   it, so copy it from there when you change your links.
+- **Your quote.** Add `"quote"` to `infoCards` and a `quote` to `starforge.config.json`, either a
+  string or `{ "text": "...", "author": "...", "source": "..." }`, and copy one of the `<picture>`
+  blocks in `README.md`, changing its name to `quote-card`. It is your text, shown as you wrote it:
+  curly quotes become plain ones, accents are dropped, and a character the card font cannot draw
+  (an emoji, say) is left out, with a warning in the workflow log.
 - **Your private contributions.** By default the workflow can only see your public activity. To
   include private contributions, create a personal access token with the `read:user` scope and
   save it as a repository secret named `STARFORGE_TOKEN`.
