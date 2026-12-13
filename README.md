@@ -24,6 +24,11 @@
   <img align="top" src="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-template/starforge-assets/graph-card.svg?v=4e912ffa30" alt="My contributions as an isometric graph: one bar for every day, taller and brighter on busier days" width="100%" />
 </picture><br>
 <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-template/starforge-assets/overview-card.svg?v=4e912ffa30" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-template/starforge-assets/overview-card-light.svg?v=4e912ffa30" />
+  <img align="top" src="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-template/starforge-assets/overview-card.svg?v=4e912ffa30" alt="An overview of my GitHub: my languages, my activity by kind, and my contributions, stars and forks" width="100%" />
+</picture><br>
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-template/starforge-assets/languages-card.svg?v=4e912ffa30" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-template/starforge-assets/languages-card-light.svg?v=4e912ffa30" />
   <img align="top" src="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-template/starforge-assets/languages-card.svg?v=4e912ffa30" alt="My languages, by share of code" width="100%" />

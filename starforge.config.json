@@ -6,7 +6,7 @@
   "presetCard": true,
   "page": true,
   "divider": "Your year",
-  "infoCards": ["languages", "heatmap", "opensource", "rhythm", "graph", "tech", "links"],
+  "infoCards": ["languages", "heatmap", "opensource", "rhythm", "graph", "tech", "links", "overview"],
   "techStack": {
     "Languages": ["Python", "C#", "TypeScript", "Dart", "JavaScript", "HTML", "CSS"],
     "Frameworks": [".NET", "Blazor", "FastAPI", "Flutter"],
