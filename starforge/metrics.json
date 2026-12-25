@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-24T10:17:13.833Z",
+  "generatedAt": "2026-12-25T10:27:13.743Z",
   "visibility": "public",
   "user": {
     "login": "ShyneChikwapulo",
@@ -11,19 +11,15 @@
     "following": 34
   },
   "window": {
-    "from": "2025-12-25",
-    "to": "2026-12-24"
+    "from": "2025-12-26",
+    "to": "2026-12-25"
   },
   "contributions": {
-    "commits": 1173,
-    "pullRequests": 77,
+    "commits": 1195,
+    "pullRequests": 85,
     "issues": 1,
     "reviews": 0,
     "calendar": [
-      {
-        "date": "2025-12-25",
-        "count": 0
-      },
       {
         "date": "2025-12-26",
         "count": 0
@@ -1478,7 +1474,11 @@
       },
       {
         "date": "2026-12-24",
-        "count": 9
+        "count": 21
+      },
+      {
+        "date": "2026-12-25",
+        "count": 18
       }
     ]
   },
@@ -1486,114 +1486,121 @@
     {
       "name": "Python",
       "color": "#3572A5",
-      "bytes": 24636663,
+      "bytes": 24663969,
       "repoCount": 12,
-      "share": 0.8537622817725065
+      "share": 0.8538397826347727
     },
     {
       "name": "TypeScript",
       "color": "#3178c6",
       "bytes": 2792587,
       "repoCount": 3,
-      "share": 0.09677469100292675
+      "share": 0.09667632476624878
     },
     {
       "name": "Dart",
       "color": "#00B4AB",
       "bytes": 388943,
       "repoCount": 1,
-      "share": 0.013478483801131832
+      "share": 0.013464783651703276
     },
     {
       "name": "HTML",
       "color": "#e34c26",
       "bytes": 387459,
       "repoCount": 10,
-      "share": 0.013427057062610045
+      "share": 0.013413409185678364
     },
     {
       "name": "C#",
       "color": "#7355dd",
       "bytes": 251072,
       "repoCount": 3,
-      "share": 0.008700683351847883
+      "share": 0.008691839578037
     },
     {
       "name": "CSS",
       "color": "#663399",
       "bytes": 244981,
       "repoCount": 8,
-      "share": 0.00848960500660785
+      "share": 0.008480975782512914
     },
     {
       "name": "JavaScript",
       "color": "#f1e05a",
       "bytes": 77711,
       "repoCount": 9,
-      "share": 0.002693007599236278
+      "share": 0.0026902703027371962
     },
     {
       "name": "C",
       "color": "#555555",
       "bytes": 43726,
       "repoCount": 1,
-      "share": 0.0015152867712962838
+      "share": 0.0015137465642893109
     },
     {
       "name": "Shell",
       "color": "#89e051",
-      "bytes": 11157,
+      "bytes": 11274,
       "repoCount": 4,
-      "share": 0.0003866362005981027
+      "share": 0.0003902936185747082
     },
     {
       "name": "PowerShell",
       "color": "#012456",
       "bytes": 8834,
       "repoCount": 1,
-      "share": 0.0003061346415778112
+      "share": 0.0003058234722803772
+    },
+    {
+      "name": "Dockerfile",
+      "color": "#384d54",
+      "bytes": 6057,
+      "repoCount": 4,
+      "share": 0.00020968675250195208
     },
     {
       "name": "Jinja",
       "color": "#a52a22",
       "bytes": 5907,
       "repoCount": 1,
-      "share": 0.00020470198412951443
+      "share": 0.00020449391563959565
     },
     {
-      "name": "Dockerfile",
-      "color": "#384d54",
-      "bytes": 5581,
-      "repoCount": 3,
-      "share": 0.00019340473564022684
+      "name": "PLpgSQL",
+      "color": "#336790",
+      "bytes": 1462,
+      "repoCount": 1,
+      "share": 0.0000506128499517672
     },
     {
       "name": "Swift",
       "color": "#F05138",
       "bytes": 900,
       "repoCount": 1,
-      "share": 0.00003118872282318655
+      "share": 0.00003115702117413849
     },
     {
       "name": "Mako",
       "color": "#7e858d",
       "bytes": 579,
       "repoCount": 1,
-      "share": 0.000020064745016250016
+      "share": 0.000020044350288695765
     },
     {
       "name": "Go Template",
       "color": "#00ADD8",
       "bytes": 356,
       "repoCount": 1,
-      "share": 0.000012336872583393794
+      "share": 0.00001232433281999256
     },
     {
       "name": "Kotlin",
       "color": "#A97BFF",
       "bytes": 128,
       "repoCount": 1,
-      "share": 0.000004435729468186532
+      "share": 0.000004431220789210808
     }
   ],
   "repositories": [
@@ -1655,7 +1662,7 @@
       "primaryLanguage": "Python",
       "topics": [],
       "createdAt": "2026-11-24T21:12:35Z",
-      "pushedAt": "2026-12-23T22:29:36Z",
+      "pushedAt": "2026-12-25T10:25:05Z",
       "isFork": false,
       "isArchived": false
     },
@@ -1668,7 +1675,7 @@
       "primaryLanguage": null,
       "topics": [],
       "createdAt": "2026-11-16T00:21:58Z",
-      "pushedAt": "2026-12-23T09:56:23Z",
+      "pushedAt": "2026-12-24T10:18:08Z",
       "isFork": false,
       "isArchived": false
     },
@@ -1694,7 +1701,7 @@
       "primaryLanguage": null,
       "topics": [],
       "createdAt": "2026-11-04T07:42:40Z",
-      "pushedAt": "2026-12-23T10:02:44Z",
+      "pushedAt": "2026-12-24T10:25:32Z",
       "isFork": false,
       "isArchived": false
     },
@@ -1848,7 +1855,7 @@
       "primaryLanguage": "JavaScript",
       "topics": [],
       "createdAt": "2026-10-04T01:32:33Z",
-      "pushedAt": "2026-12-23T17:06:21Z",
+      "pushedAt": "2026-12-24T17:06:29Z",
       "isFork": false,
       "isArchived": false
     },
@@ -2002,9 +2009,9 @@
     "forks": 2
   },
   "pullRequestStats": {
-    "opened": 77,
-    "merged": 75,
-    "mergedAllTime": 75
+    "opened": 85,
+    "merged": 82,
+    "mergedAllTime": 82
   },
   "community": {
     "sponsoring": 0,
@@ -2022,32 +2029,25 @@
         "primaryLanguage": "Python"
       },
       {
-        "nameWithOwner": "ShyneChikwapulo/Starforge",
-        "url": "https://github.com/ShyneChikwapulo/Starforge",
-        "description": "Turn your GitHub data into 3D visualisations, with no third-party servers.",
-        "stars": 0,
-        "primaryLanguage": "TypeScript"
-      },
-      {
-        "nameWithOwner": "ShyneChikwapulo/ml-advisor",
-        "url": "https://github.com/ShyneChikwapulo/ml-advisor",
-        "description": "A mobile app that helps software engineering students and developers choose a machine-learning model for software bug prediction. It combines a model library, side-by-side comparison, a guided recommendation wizard and an AI chat grounded in published research.",
+        "nameWithOwner": "ShyneChikwapulo/edrycleaners-referral-api",
+        "url": "https://github.com/ShyneChikwapulo/edrycleaners-referral-api",
+        "description": null,
         "stars": 0,
         "primaryLanguage": "Python"
       },
       {
-        "nameWithOwner": "ShyneChikwapulo/inkrepublik",
-        "url": "https://github.com/ShyneChikwapulo/inkrepublik",
-        "description": "A booking website and admin panel for a tattoo studio, built with ASP.NET Core and Blazor Server on .NET 10.",
-        "stars": 1,
-        "primaryLanguage": "HTML"
-      },
-      {
-        "nameWithOwner": "ShyneChikwapulo/butchers-mermaid",
-        "url": "https://github.com/ShyneChikwapulo/butchers-mermaid",
-        "description": "A website for The Butcher's Mermaid, a high-end butchery, restaurant, bar and deli in Hout Bay, Cape Town. Built with .NET 10 and Blazor.",
+        "nameWithOwner": "ShyneChikwapulo/leetcode-solutions",
+        "url": "https://github.com/ShyneChikwapulo/leetcode-solutions",
+        "description": "Collection of LeetCode questions to ace the coding interview! - Created using [LeetHub-3.0](https://github.com/raphaelheinz/LeetHub-3.0)",
         "stars": 0,
         "primaryLanguage": "C#"
+      },
+      {
+        "nameWithOwner": "ShyneChikwapulo/VossieGram",
+        "url": "https://github.com/ShyneChikwapulo/VossieGram",
+        "description": "Social media platform enabling users to follow/unfollow, upload posts, like content, view profiles, search users, update profiles, and engage in real-time chat with other users. Features also include browsing news, accessing a library for finding books.",
+        "stars": 0,
+        "primaryLanguage": "Python"
       }
     ],
     "notable": {
@@ -2056,13 +2056,13 @@
         {
           "nameWithOwner": "appwrite/appwrite",
           "url": "https://github.com/appwrite/appwrite",
-          "stars": 59324,
+          "stars": 59378,
           "mergedPullRequests": 1
         },
         {
           "nameWithOwner": "github/docs",
           "url": "https://github.com/github/docs",
-          "stars": 21797,
+          "stars": 21803,
           "mergedPullRequests": 2
         },
         {
@@ -2074,7 +2074,7 @@
         {
           "nameWithOwner": "dotnet/docs",
           "url": "https://github.com/dotnet/docs",
-          "stars": 4801,
+          "stars": 4800,
           "mergedPullRequests": 1
         }
       ]
