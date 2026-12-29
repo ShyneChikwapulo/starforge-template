@@ -1,29 +1,25 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-28T11:24:26.653Z",
+  "generatedAt": "2026-12-29T10:55:27.639Z",
   "visibility": "public",
   "user": {
     "login": "ShyneChikwapulo",
     "name": "shine chikwapulo",
-    "avatarUrl": "https://avatars.githubusercontent.com/u/145371101?u=9783ec274a389be0de072e9ca98e94af2de03362&v=4",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/145371101?u=e96f8cfecdbc861a5f04b94faac8ed4841a8e22f&v=4",
     "createdAt": "2023-09-18T15:34:48Z",
     "followers": 13,
     "following": 34
   },
   "window": {
-    "from": "2025-12-29",
-    "to": "2026-12-28"
+    "from": "2025-12-30",
+    "to": "2026-12-29"
   },
   "contributions": {
-    "commits": 1200,
-    "pullRequests": 85,
+    "commits": 1223,
+    "pullRequests": 91,
     "issues": 1,
     "reviews": 0,
     "calendar": [
-      {
-        "date": "2025-12-29",
-        "count": 0
-      },
       {
         "date": "2025-12-30",
         "count": 0
@@ -1478,7 +1474,11 @@
       },
       {
         "date": "2026-12-28",
-        "count": 0
+        "count": 15
+      },
+      {
+        "date": "2026-12-29",
+        "count": 16
       }
     ]
   },
@@ -1488,119 +1488,119 @@
       "color": "#3572A5",
       "bytes": 24663969,
       "repoCount": 12,
-      "share": 0.8538397826347727
+      "share": 0.8532009883085304
     },
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "bytes": 2792587,
+      "bytes": 2814214,
       "repoCount": 3,
-      "share": 0.09667632476624878
+      "share": 0.09735214012439371
     },
     {
       "name": "Dart",
       "color": "#00B4AB",
       "bytes": 388943,
       "repoCount": 1,
-      "share": 0.013464783651703276
+      "share": 0.01345471006696792
     },
     {
       "name": "HTML",
       "color": "#e34c26",
       "bytes": 387459,
       "repoCount": 10,
-      "share": 0.013413409185678364
+      "share": 0.01340337403639434
     },
     {
       "name": "C#",
       "color": "#7355dd",
       "bytes": 251072,
       "repoCount": 3,
-      "share": 0.008691839578037
+      "share": 0.00868533683838961
     },
     {
       "name": "CSS",
       "color": "#663399",
       "bytes": 244981,
       "repoCount": 8,
-      "share": 0.008480975782512914
+      "share": 0.008474630799155322
     },
     {
       "name": "JavaScript",
       "color": "#f1e05a",
       "bytes": 77711,
       "repoCount": 9,
-      "share": 0.0026902703027371962
+      "share": 0.0026882575956223512
     },
     {
       "name": "C",
       "color": "#555555",
       "bytes": 43726,
       "repoCount": 1,
-      "share": 0.0015137465642893109
+      "share": 0.0015126140652698193
     },
     {
       "name": "Shell",
       "color": "#89e051",
       "bytes": 11274,
       "repoCount": 4,
-      "share": 0.0003902936185747082
+      "share": 0.0003900016231041472
     },
     {
       "name": "PowerShell",
       "color": "#012456",
       "bytes": 8834,
       "repoCount": 1,
-      "share": 0.0003058234722803772
+      "share": 0.00030559467256537494
     },
     {
       "name": "Dockerfile",
       "color": "#384d54",
       "bytes": 6057,
       "repoCount": 4,
-      "share": 0.00020968675250195208
+      "share": 0.00020952987680874756
     },
     {
       "name": "Jinja",
       "color": "#a52a22",
       "bytes": 5907,
       "repoCount": 1,
-      "share": 0.00020449391563959565
+      "share": 0.00020434092493136401
     },
     {
       "name": "PLpgSQL",
       "color": "#336790",
       "bytes": 1462,
       "repoCount": 1,
-      "share": 0.0000506128499517672
+      "share": 0.00005057498429823162
     },
     {
       "name": "Swift",
       "color": "#F05138",
       "bytes": 900,
       "repoCount": 1,
-      "share": 0.00003115702117413849
+      "share": 0.00003113371126430127
     },
     {
       "name": "Mako",
       "color": "#7e858d",
       "bytes": 579,
       "repoCount": 1,
-      "share": 0.000020044350288695765
+      "share": 0.000020029354246700483
     },
     {
       "name": "Go Template",
       "color": "#00ADD8",
       "bytes": 356,
       "repoCount": 1,
-      "share": 0.00001232433281999256
+      "share": 0.000012315112455656947
     },
     {
       "name": "Kotlin",
       "color": "#A97BFF",
       "bytes": 128,
       "repoCount": 1,
-      "share": 0.000004431220789210808
+      "share": 0.000004427905602033959
     }
   ],
   "repositories": [
@@ -1614,6 +1614,32 @@
       "topics": [],
       "createdAt": "2026-09-18T15:50:09Z",
       "pushedAt": "2026-10-04T00:23:10Z",
+      "isFork": false,
+      "isArchived": false
+    },
+    {
+      "name": "ShyneChikwapulo",
+      "url": "https://github.com/ShyneChikwapulo/ShyneChikwapulo",
+      "description": null,
+      "stars": 0,
+      "forks": 0,
+      "primaryLanguage": null,
+      "topics": [],
+      "createdAt": "2026-12-29T03:08:48Z",
+      "pushedAt": "2026-12-29T03:30:48Z",
+      "isFork": false,
+      "isArchived": false
+    },
+    {
+      "name": "starforge-glass-template",
+      "url": "https://github.com/ShyneChikwapulo/starforge-glass-template",
+      "description": "Glass GitHub profile README, drawn by Starforge",
+      "stars": 0,
+      "forks": 0,
+      "primaryLanguage": null,
+      "topics": [],
+      "createdAt": "2026-12-28T19:16:47Z",
+      "pushedAt": "2026-12-29T10:50:58Z",
       "isFork": false,
       "isArchived": false
     },
@@ -1675,7 +1701,7 @@
       "primaryLanguage": null,
       "topics": [],
       "createdAt": "2026-11-16T00:21:58Z",
-      "pushedAt": "2026-12-27T10:15:03Z",
+      "pushedAt": "2026-12-28T11:25:14Z",
       "isFork": false,
       "isArchived": false
     },
@@ -1701,7 +1727,7 @@
       "primaryLanguage": null,
       "topics": [],
       "createdAt": "2026-11-04T07:42:40Z",
-      "pushedAt": "2026-12-27T10:19:23Z",
+      "pushedAt": "2026-12-28T11:33:03Z",
       "isFork": false,
       "isArchived": false
     },
@@ -1725,7 +1751,7 @@
         "webp"
       ],
       "createdAt": "2026-11-03T11:08:08Z",
-      "pushedAt": "2026-12-19T19:33:31Z",
+      "pushedAt": "2026-12-29T03:35:26Z",
       "isFork": false,
       "isArchived": false
     },
@@ -1847,15 +1873,15 @@
       "isArchived": false
     },
     {
-      "name": "ShyneChikwapulo",
-      "url": "https://github.com/ShyneChikwapulo/ShyneChikwapulo",
+      "name": "profile-classic",
+      "url": "https://github.com/ShyneChikwapulo/profile-classic",
       "description": null,
       "stars": 0,
       "forks": 0,
       "primaryLanguage": "JavaScript",
       "topics": [],
       "createdAt": "2026-10-04T01:32:33Z",
-      "pushedAt": "2026-12-27T16:51:28Z",
+      "pushedAt": "2026-12-28T20:40:40Z",
       "isFork": false,
       "isArchived": false
     },
@@ -2004,14 +2030,14 @@
     }
   ],
   "totals": {
-    "repositories": 29,
+    "repositories": 31,
     "stars": 1,
     "forks": 2
   },
   "pullRequestStats": {
-    "opened": 85,
-    "merged": 83,
-    "mergedAllTime": 83
+    "opened": 91,
+    "merged": 89,
+    "mergedAllTime": 89
   },
   "community": {
     "sponsoring": 0,
@@ -2056,19 +2082,19 @@
         {
           "nameWithOwner": "appwrite/appwrite",
           "url": "https://github.com/appwrite/appwrite",
-          "stars": 59524,
+          "stars": 59554,
           "mergedPullRequests": 1
         },
         {
           "nameWithOwner": "github/docs",
           "url": "https://github.com/github/docs",
-          "stars": 21840,
+          "stars": 21853,
           "mergedPullRequests": 2
         },
         {
           "nameWithOwner": "dotnet/orleans",
           "url": "https://github.com/dotnet/orleans",
-          "stars": 10945,
+          "stars": 10946,
           "mergedPullRequests": 2
         },
         {
